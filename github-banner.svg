@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="384" viewBox="0 0 1280 384" role="img" aria-labelledby="title desc">
+<title id="title">Joshua Simpson • Game Development</title><desc id="desc">Midnight blue title screen with a teal wireframe platformer landscape.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#080f20"/><stop offset=".58" stop-color="#101b32"/><stop offset="1" stop-color="#102a3c"/></linearGradient><linearGradient id="a"><stop stop-color="#79ffdf"/><stop offset="1" stop-color="#25bddd"/></linearGradient><linearGradient id="h"><stop stop-color="#57eacc" stop-opacity="0"/><stop offset="1" stop-color="#57eacc" stop-opacity=".24"/></linearGradient><pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9ccde1" opacity=".17"/></pattern></defs>
+<rect width="1280" height="384" rx="26" fill="url(#bg)"/><rect x="1" y="1" width="1278" height="382" rx="25" fill="none" stroke="#304958" stroke-width="2"/>
+<rect x="698" y="26" width="551" height="306" fill="url(#dot)"/>
+<path d="M619 329h600M682 298h537M748 268h471M815 240h404M891 216h328M965 194h254M996 185L755 329m277-144-126 144m166-144 5 144m33-144 127 144" fill="none" stroke="url(#h)"/>
+<g fill="#13374c" stroke="#57eacd" stroke-width="1.8"><path d="M710 286l80-42 99 18-79 43z"/><path d="M810 305l79-43v18l-79 43-100-18v-19z" fill="#0d2639"/><path d="M868 220l82-43 97 18-82 43z"/><path d="M965 238l82-43v18l-82 44-97-19v-18z" fill="#0d2639"/><path d="M1025 153l84-44 103 19-84 44z"/><path d="M1128 172l84-44v19l-84 44-103-19v-19z" fill="#0d2639"/></g>
+<g stroke="#77f5da" stroke-width="2" fill="none"><path d="M810 257Q864 145 940 196M971 190Q1033 81 1102 128" stroke-dasharray="3 9" stroke-linecap="round" opacity=".72"/><path d="M1095 120l7 8-11 1"/><path d="M1107 118V65l37 7-37 15"/></g><circle cx="809" cy="256" r="6" fill="#90ffe5"/>
+<g fill="#5deccf"><circle cx="1043" cy="58" r="2"/><circle cx="1163" cy="85" r="2"/><circle cx="1184" cy="211" r="2"/><circle cx="900" cy="109" r="2"/></g>
+<rect x="63" y="56" width="8" height="8" rx="2" fill="#72efd4"/>
+<text x="83" y="65" fill="#8adacb" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="3">JSIMPSON7  /  DEV PORTFOLIO</text>
+<text x="60" y="164" fill="#f4f8ff" font-family="DejaVu Sans, sans-serif" font-size="72" font-weight="bold" letter-spacing="-2">Joshua</text>
+<text x="60" y="240" fill="#f4f8ff" font-family="DejaVu Sans, sans-serif" font-size="72" font-weight="bold" letter-spacing="-2">Simpson<tspan fill="#71f4d4">.</tspan></text>
+<text x="64" y="282" fill="#a4bdcd" font-family="monospace" font-size="20">Game development · Unity · C# · C++</text>
+<path d="M64 327h278" stroke="url(#a)" stroke-width="3"/><path d="M352 327h16m8 0h8" stroke="#40c9c5" stroke-width="3" opacity=".62"/>
+<text x="1215" y="346" text-anchor="end" fill="#7c9bab" font-family="monospace" letter-spacing="2" font-size="12">01 / GAMEPLAY</text>
+</svg>
